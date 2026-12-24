@@ -1,0 +1,49 @@
+{
+  "id": "fBpbFseIcuHfwsQz",
+  "name": "ebooks-draft",
+  "active": false,
+  "activeVersionId": null,
+  "createdAt": "2026-12-24T07:29:14.238Z",
+  "updatedAt": "2026-12-24T09:17:00.692Z",
+  "isArchived": false,
+  "versionId": "dc5e9696-4bf0-4fea-a90a-768871e858af",
+  "triggerCount": 0,
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "f843f67d-bbf1-4861-90f7-931bf2450f53",
+      "name": "When clicking ‘Execute workflow’"
+    }
+  ],
+  "connections": {},
+  "nodeGroups": [],
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "staticData": null,
+  "pinData": {},
+  "meta": null,
+  "tags": [],
+  "shared": [
+    {
+      "role": "workflow:owner",
+      "workflowId": "fBpbFseIcuHfwsQz",
+      "projectId": "XHw5NVbwIpdobTew",
+      "createdAt": "2026-12-24T07:29:14.239Z",
+      "updatedAt": "2026-12-24T07:29:14.239Z"
+    }
+  ],
+  "activeVersion": null,
+  "_fileName": "ebooks-draft.json",
+  "_currentSize": 1014,
+  "_githubSize": null,
+  "_changed": true,
+  "_isNew": true
+}
