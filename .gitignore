@@ -1,0 +1,5 @@
+# n8n files
+.env
+n8n_data/
+n8n-files/*
+!n8n-files/.gitkeep
