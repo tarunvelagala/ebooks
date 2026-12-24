@@ -4,9 +4,9 @@
   "active": false,
   "activeVersionId": null,
   "createdAt": "2026-12-24T07:30:06.988Z",
-  "updatedAt": "2026-12-24T09:23:37.131Z",
+  "updatedAt": "2026-12-24T09:24:29.587Z",
   "isArchived": false,
-  "versionId": "69042d8e-652f-4b53-8310-a601f17f1bed",
+  "versionId": "4bd75682-7185-4ea3-8023-eadffdcfb0f3",
   "triggerCount": 0,
   "nodes": [
     {
@@ -93,7 +93,9 @@
       "parameters": {
         "rule": {
           "interval": [
-            {}
+            {
+              "field": "minutes"
+            }
           ]
         }
       },
@@ -587,8 +589,8 @@
   ],
   "activeVersion": null,
   "_fileName": "sync-self-hosted-workflow-backups-to-github-for-version-control.json",
-  "_currentSize": 18958,
-  "_githubSize": 19124,
+  "_currentSize": 19004,
+  "_githubSize": 19133,
   "_changed": true,
   "_isNew": false
 }
