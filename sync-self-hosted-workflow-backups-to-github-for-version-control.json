@@ -4,9 +4,9 @@
   "active": false,
   "activeVersionId": null,
   "createdAt": "2026-12-24T07:30:06.988Z",
-  "updatedAt": "2026-12-24T09:22:55.334Z",
+  "updatedAt": "2026-12-24T09:23:37.131Z",
   "isArchived": false,
-  "versionId": "55f86bb9-e086-4360-b067-b223396c8548",
+  "versionId": "69042d8e-652f-4b53-8310-a601f17f1bed",
   "triggerCount": 0,
   "nodes": [
     {
@@ -454,18 +454,18 @@
     },
     "Any Files to Delete?": {
       "main": [
-        [
-          {
-            "node": "Delete Orphaned File",
-            "type": "main",
-            "index": 0
-          }
-        ]
+        []
       ]
     },
     "Update Existing File": {
       "main": [
-        []
+        [
+          {
+            "node": "Find Orphaned Files to Delete",
+            "type": "main",
+            "index": 0
+          }
+        ]
       ]
     },
     "Fetch All n8n Workflows": {
@@ -587,8 +587,8 @@
   ],
   "activeVersion": null,
   "_fileName": "sync-self-hosted-workflow-backups-to-github-for-version-control.json",
-  "_currentSize": 18949,
-  "_githubSize": 19261,
+  "_currentSize": 18958,
+  "_githubSize": 19124,
   "_changed": true,
   "_isNew": false
 }
