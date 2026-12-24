@@ -4,9 +4,9 @@
   "active": false,
   "activeVersionId": null,
   "createdAt": "2026-12-24T07:30:06.988Z",
-  "updatedAt": "2026-12-24T09:10:30.321Z",
+  "updatedAt": "2026-12-24T09:19:15.808Z",
   "isArchived": false,
-  "versionId": "be279056-344a-43ea-bc20-dc6b03b77e67",
+  "versionId": "0af05ffb-00f8-4cd2-b986-b813b7d13a5e",
   "triggerCount": 0,
   "nodes": [
     {
@@ -281,13 +281,15 @@
         "operation": "edit",
         "owner": {
           "__rl": true,
-          "mode": "name",
-          "value": ""
+          "value": "tarunvelagala",
+          "mode": "name"
         },
         "repository": {
           "__rl": true,
+          "value": "ebooks",
           "mode": "list",
-          "value": ""
+          "cachedResultName": "ebooks",
+          "cachedResultUrl": "https://github.com/tarunvelagala/ebooks"
         },
         "filePath": "={{ $('Fetch All n8n Workflows').item.json.name.replace(/\\s+/g, '-').toLowerCase() }}.json",
         "fileContent": "={{ $('Encode as Base64').item.json.data }}",
@@ -382,13 +384,15 @@
         "operation": "delete",
         "owner": {
           "__rl": true,
-          "mode": "name",
-          "value": ""
+          "value": "tarunvelagala",
+          "mode": "name"
         },
         "repository": {
           "__rl": true,
+          "value": "ebooks",
           "mode": "list",
-          "value": ""
+          "cachedResultName": "ebooks",
+          "cachedResultUrl": "https://github.com/tarunvelagala/ebooks"
         },
         "filePath": "={{ $json.path }}",
         "commitMessage": "=chore: remove deleted workflow {{ $json.path }}"
@@ -589,8 +593,8 @@
   ],
   "activeVersion": null,
   "_fileName": "sync-self-hosted-workflow-backups-to-github-for-version-control.json",
-  "_currentSize": 18824,
-  "_githubSize": null,
+  "_currentSize": 19086,
+  "_githubSize": 18997,
   "_changed": true,
-  "_isNew": true
+  "_isNew": false
 }
